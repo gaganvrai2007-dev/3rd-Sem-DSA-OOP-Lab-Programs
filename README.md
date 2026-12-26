@@ -25,6 +25,25 @@ The repository contains the program solutions only. The corresponding problem st
 - **OOPS/** — C++ programs from the Object-Oriented Programming lab cycle.
 
 The original source filenames have been retained to make it easier to match programs with the corresponding lab-cycle exercises.
+## Topics Covered
+
+### Data Structures and Algorithms (C)
+- Arrays and Linked Lists
+- Stacks and Queues
+- Circular and Doubly Linked Lists
+- Infix, Prefix and Postfix Expressions
+- Searching and Sorting
+- Dynamic Memory Allocation
+
+### Object-Oriented Programming (C++)
+- Classes and Objects
+- Constructors and Destructors
+- Function Overloading
+- Operator Overloading
+- Friend Functions
+- Inheritance
+- Polymorphism
+- File Handling
 
 ## Requirements
 
